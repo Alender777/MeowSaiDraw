@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#e91e8c" />
+  <title>貓賽 700追無償抽獎</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="title-bar" role="banner">
+      <div class="potaxie-avo" aria-hidden="true">
+        <img src="assets/redoff3vbkad1.jpeg" alt="" width="72" height="72" decoding="async" />
+      </div>
+      <div class="title-text">
+        <h1>貓賽的700追無償抽獎</h1>
+      </div>
+      <div class="potaxie-avo" aria-hidden="true">
+        <img src="assets/redoff3vbkad1.jpeg" alt="" width="72" height="72" decoding="async" />
+      </div>
+    </header>
+
+    <section class="info-card" aria-label="活動說明">
+      <p><strong>【700追無償】</strong>兩張圖各一個名額，抽獎時各自獨立。</p>
+      <p><strong>資格：</strong>好友或追蹤；於留言留下設定圖並標註 <strong>A圖</strong> 或 <strong>B圖</strong>。</p>
+      <p><strong>截止：</strong>4/2 23:59 止（請以貼文為準）。</p>
+    </section>
+
+    <div class="controls">
+      <div class="pool-tabs" role="tablist" aria-label="選擇名單">
+        <button type="button" id="tabA" role="tab" aria-pressed="true" aria-controls="panelA">A圖 名單</button>
+        <button type="button" id="tabB" role="tab" aria-pressed="false" aria-controls="panelB">B圖 名單</button>
+      </div>
+      <button type="button" class="draw-btn" id="drawBtn">
+        <span class="draw-btn__emoji" aria-hidden="true">💅</span>
+        <span class="draw-btn__label">開始抽這一池</span>
+      </button>
+    </div>
+
+    <details class="editor">
+      <summary>編輯參加者名單（每行一個名字）</summary>
+      <div class="editor-body">
+        <div id="panelA" role="tabpanel" aria-labelledby="tabA">
+          <label for="namesA">A圖 參加者</label>
+          <textarea id="namesA" placeholder="每行一個暱稱&#10;例如：&#10;貓賽&#10;菲立克斯"></textarea>
+        </div>
+        <div id="panelB" role="tabpanel" aria-labelledby="tabB" hidden>
+          <label for="namesB">B圖 參加者</label>
+          <textarea id="namesB" placeholder="每行一個暱稱&#10;例如：&#10;貓賽&#10;菲立克斯"></textarea>
+        </div>
+        <p class="hint">貼上留言區整理好的名單即可。切換 A/B 可編輯不同池；內容僅存在本機瀏覽器。</p>
+      </div>
+    </details>
+
+    <div class="grid-wrap">
+      <p class="grid-label" id="gridLabel">目前顯示：A圖 名單</p>
+      <div class="name-grid cols-desktop" id="nameGrid" aria-live="polite"></div>
+    </div>
+
+    <div class="result-banner" id="resultBanner" role="status"></div>
+
+    <footer class="site-footer">
+      <p class="site-footer__tagline">僅供抽獎展示用 · 貓賽</p>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

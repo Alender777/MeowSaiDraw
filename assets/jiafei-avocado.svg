@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="skin" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#b8e994"/>
+      <stop offset="45%" stop-color="#78c850"/>
+      <stop offset="100%" stop-color="#2d8f47"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- j¨¼ -->
+  <path fill="url(#skin)" stroke="#1f5c33" stroke-width="2.5" stroke-linejoin="round"
+    d="M60 14c18 0 32 14 36 32 4 22-6 48-28 62-6 4-14 6-22 6-26 0-44-22-44-50 0-24 14-44 36-50 7-2 14-2 22 0z"/>
+  <ellipse cx="52" cy="38" rx="22" ry="28" fill="url(#shine)"/>
+  <!-- j¨} -->
+  <ellipse cx="60" cy="72" rx="18" ry="22" fill="#6d4c41" stroke="#3e2723" stroke-width="2"/>
+  <ellipse cx="60" cy="68" rx="9" ry="7" fill="#4e342e"/>
+  <!-- Jiafei n -->
+  <ellipse cx="38" cy="58" rx="10" ry="6" fill="#ff4da6" opacity="0.55" transform="rotate(-12 38 58)"/>
+  <ellipse cx="82" cy="58" rx="10" ry="6" fill="#ff4da6" opacity="0.55" transform="rotate(12 82 58)"/>
+  <!--  -->
+  <path fill="#e91e8c" stroke="#ad1457" stroke-width="1.5" stroke-linejoin="round"
+    d="M48 78c4-2 8-3 12-3s8 1 12 3c-4 5-8 7-12 7s-8-2-12-7z"/>
+  <!-- ƒI -->
+  <path fill="#fff59d" stroke="#f9a825" stroke-width="1" d="M88 28l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+  <circle cx="28" cy="36" r="3" fill="#ffecb3" stroke="#ff8f00" stroke-width="1"/>
+</svg>
